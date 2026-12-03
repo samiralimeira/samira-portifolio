@@ -35,19 +35,37 @@ const content = /* ADMIN_DATA_BEGIN */
       "src": "/photos/inicio/capa2.png",
       "alt": "Fotografia documental 2",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "heroCrop": {
+        "fit": "cover",
+        "x": 50,
+        "y": 50,
+        "zoom": 100
+      }
     },
     {
       "src": "/photos/inicio/capa3.png",
       "alt": "Fotografia documental 3",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "heroCrop": {
+        "fit": "cover",
+        "x": 50,
+        "y": 50,
+        "zoom": 109
+      }
     },
     {
       "src": "/photos/inicio/capa4.png",
       "alt": "Fotografia documental 4",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "heroCrop": {
+        "fit": "contain",
+        "x": 50,
+        "y": 50,
+        "zoom": 113
+      }
     },
     {
       "src": "/photos/inicio/capa5.png",
