@@ -196,4 +196,42 @@ export const projects:Project[]=[
         "slug":  "vida-real"
     }
 ];
-export const featured:Photo[]=projects.flatMap(p=>p.photos.slice(0,3));
+
+export const featured: Photo[] = [
+  {
+    src: "/photos/inicio/capa.png",
+    alt: "Fotografia documental 1",
+    width: 1920,
+    height: 1080
+  },
+  {
+    src: "/photos/inicio/capa2.png",
+    alt: "Fotografia documental 2",
+    width: 1920,
+    height: 1080
+  },
+  {
+    src: "/photos/inicio/capa3.png",
+    alt: "Fotografia documental 3",
+    width: 1920,
+    height: 1080
+  },
+  {
+    src: "/photos/inicio/capa4.png",
+    alt: "Fotografia documental 4",
+    width: 1920,
+    height: 1080
+  },
+  {
+    src: "/photos/inicio/capa5.png",
+    alt: "Fotografia documental 5",
+    width: 1920,
+    height: 1080
+  },
+  {
+    src: "/photos/inicio/capa6.png",
+    alt: "Fotografia documental 6",
+    width: 1920,
+    height: 1080
+  }
+];
