@@ -75,8 +75,8 @@ const content = /* ADMIN_DATA_BEGIN */
       "heroCrop": {
         "fit": "contain",
         "x": 50,
-        "y": 37,
-        "zoom": 130
+        "y": 28,
+        "zoom": 121
       }
     },
     {
@@ -85,7 +85,7 @@ const content = /* ADMIN_DATA_BEGIN */
       "width": 1920,
       "height": 1080,
       "heroCrop": {
-        "fit": "contain",
+        "fit": "cover",
         "x": 50,
         "y": 50,
         "zoom": 131
