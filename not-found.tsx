@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <section className="section inner"><h1>404.</h1><p>Este projeto não está disponível.</p><Link href="/portfolio">Voltar ao portfólio ↗</Link></section>}
