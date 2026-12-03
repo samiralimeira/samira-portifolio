@@ -1,4 +1,4 @@
-export type Photo={src:string;alt:string;width:number;height:number;caption?:string};
+export type Photo={src:string;alt:string;width:number;height:number;caption?:string;displaySize?:string};
 export type Project={slug:string;title:string;category:string;description?:string;location?:string;year?:string;credits?:string;photos:Photo[]};
 const content = /* ADMIN_DATA_BEGIN */
 {
@@ -63,10 +63,10 @@ const content = /* ADMIN_DATA_BEGIN */
       "category": "Editorial",
       "photos": [
         {
-          "alt": "Editorial - 07",
-          "width": 576,
+          "alt": "Editorial - 13",
+          "width": 486,
           "height": 864,
-          "src": "/photos/Editorial/07.png"
+          "src": "/photos/Editorial/13.png"
         },
         {
           "alt": "Editorial - 08",
@@ -81,22 +81,34 @@ const content = /* ADMIN_DATA_BEGIN */
           "src": "/photos/Editorial/09.png"
         },
         {
+          "src": "/photos/admin/16754e93-113a-4361-9a50-65c11495b438.png",
+          "alt": "Samira Limeira - Portifólio de fotografia (30)",
+          "width": 486,
+          "height": 864
+        },
+        {
+          "src": "/photos/admin/1cf8673b-8628-4fda-91f8-f391d068fbe7.png",
+          "alt": "Samira Limeira - Portifólio de fotografia (34)",
+          "width": 575,
+          "height": 864
+        },
+        {
           "alt": "Editorial - 10",
           "width": 486,
           "height": 864,
           "src": "/photos/Editorial/10.png"
         },
         {
+          "alt": "Editorial - 07",
+          "width": 576,
+          "height": 864,
+          "src": "/photos/Editorial/07.png"
+        },
+        {
           "alt": "Editorial - 11",
           "width": 486,
           "height": 864,
           "src": "/photos/Editorial/11.png"
-        },
-        {
-          "alt": "Editorial - 13",
-          "width": 486,
-          "height": 864,
-          "src": "/photos/Editorial/13.png"
         },
         {
           "src": "/photos/admin/19a42545-85c6-460a-86b4-8cd43f89bf84.png",
@@ -123,6 +135,12 @@ const content = /* ADMIN_DATA_BEGIN */
           "height": 864
         },
         {
+          "src": "/photos/admin/a35283e1-1742-41c0-b462-329e3918f0db.png",
+          "alt": "Samira Limeira - Portifólio de fotografia (29)",
+          "width": 486,
+          "height": 864
+        },
+        {
           "src": "/photos/admin/25a78bd0-ff38-4e68-9ebe-e751bdf3b7ed.png",
           "alt": "Samira Limeira - Portifólio de fotografia (36)",
           "width": 1538,
@@ -135,12 +153,6 @@ const content = /* ADMIN_DATA_BEGIN */
           "height": 864
         },
         {
-          "src": "/photos/admin/1cf8673b-8628-4fda-91f8-f391d068fbe7.png",
-          "alt": "Samira Limeira - Portifólio de fotografia (34)",
-          "width": 575,
-          "height": 864
-        },
-        {
           "src": "/photos/admin/64e5e594-5229-4257-8cdd-4002e1e6c897.png",
           "alt": "Samira Limeira - Portifólio de fotografia (32)",
           "width": 464,
@@ -150,18 +162,6 @@ const content = /* ADMIN_DATA_BEGIN */
           "src": "/photos/admin/39ff0c2a-05b9-4205-af5c-982e00d5a718.png",
           "alt": "Samira Limeira - Portifólio de fotografia (31)",
           "width": 1419,
-          "height": 864
-        },
-        {
-          "src": "/photos/admin/16754e93-113a-4361-9a50-65c11495b438.png",
-          "alt": "Samira Limeira - Portifólio de fotografia (30)",
-          "width": 486,
-          "height": 864
-        },
-        {
-          "src": "/photos/admin/a35283e1-1742-41c0-b462-329e3918f0db.png",
-          "alt": "Samira Limeira - Portifólio de fotografia (29)",
-          "width": 486,
           "height": 864
         }
       ]
