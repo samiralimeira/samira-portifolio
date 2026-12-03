@@ -1,0 +1,15 @@
+{
+  "paper": "#F5F4F0",
+  "ink": "#101010",
+  "header": "#101010",
+  "headerText": "#F5F4F0",
+  "headingFont": "georgia",
+  "bodyFont": "arial",
+  "titleScale": 100,
+  "heroScale": 100,
+  "bodySize": 15,
+  "gap": 16,
+  "columns": 4,
+  "spacing": 100,
+  "heroLayout": "editorial"
+}

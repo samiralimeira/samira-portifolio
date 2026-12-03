@@ -20,3 +20,12 @@
 @media(max-width:1100px){.sizedMosaic{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:700px){.sizedMosaic{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:8px;}}
 @media(max-width:340px){.sizedMosaic{grid-template-columns:minmax(0,1fr);}.sizedItem[data-size=large]{grid-column:1/-1;}}
+
+/* Preferências de aparência, usadas também na prévia administrativa. */
+.mosaic{column-count:var(--mosaic-cols,4);column-gap:var(--mosaic-gap,16px)}
+.mosaic>div{margin-bottom:var(--mosaic-gap,16px)}
+.sizedMosaic{grid-template-columns:repeat(var(--mosaic-cols,4),minmax(0,1fr));column-gap:var(--mosaic-gap,16px);row-gap:var(--mosaic-gap,16px)}
+@media(max-width:1100px){.mosaic{column-count:var(--mosaic-tablet-cols,3)}.sizedMosaic{grid-template-columns:repeat(var(--mosaic-tablet-cols,3),minmax(0,1fr))}}
+@media(max-width:700px){.mosaic{column-count:2;column-gap:min(var(--mosaic-gap,16px),12px)}.mosaic>div{margin-bottom:min(var(--mosaic-gap,16px),12px)}.sizedMosaic{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:min(var(--mosaic-gap,16px),12px)}}
+@media(max-width:340px){.mosaic{column-count:1}.sizedMosaic{grid-template-columns:minmax(0,1fr)}}
+.sizedMosaic[data-measured=true]{row-gap:0}

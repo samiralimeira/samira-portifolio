@@ -1,0 +1,30 @@
+/* Configurações publicadas pelo painel; as regras originais permanecem intactas. */
+body{font-family:var(--body-font,Arial,Helvetica,sans-serif);font-size:var(--body-size,15px)}
+.header,.hero,.full-menu,footer{background:var(--site-dark,#101010);color:var(--site-light,#F5F4F0)}
+.signature,.full-menu a,.hero-title h1,.section h1,.section h2,.bio,.footer-name{font-family:var(--heading-font,Georgia,serif)}
+.hero-title h1{font-size:clamp(calc(54px * var(--hero-scale,1)),calc(12vw * var(--hero-scale,1)),calc(190px * var(--hero-scale,1)));overflow-wrap:normal}
+.section h1{font-size:clamp(calc(40px * var(--title-scale,1)),calc(9vw * var(--title-scale,1)),calc(132px * var(--title-scale,1)))}
+.section h2{font-size:clamp(calc(30px * var(--title-scale,1)),calc(6vw * var(--title-scale,1)),calc(90px * var(--title-scale,1)))}
+.project-label h2{font-size:clamp(calc(23px * var(--title-scale,1)),calc(4vw * var(--title-scale,1)),calc(52px * var(--title-scale,1)))}
+.section{padding-block:calc(95px * var(--section-scale,1))}
+.statement{background:var(--paper);border-color:currentColor}
+.send,.filters button[aria-pressed=true]{background:var(--site-dark);color:var(--site-light)}
+.project-label>span,.caption{color:var(--ink);opacity:.8}
+footer p,.footer-links small,.full-menu small{color:inherit;opacity:.85}
+body[data-hero-layout=centered] .hero{flex-direction:column;justify-content:center;text-align:center;padding:40px 5vw 100px;gap:24px}
+body[data-hero-layout=centered] .hero-image{position:relative;inset:auto;z-index:auto;width:100%;height:55svh;background:transparent}
+body[data-hero-layout=centered] .hero-title h1{font-size:clamp(44px,calc(8vw * var(--hero-scale,1)),140px);line-height:.9}
+body[data-hero-layout=split] .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:3vw;align-items:center}
+body[data-hero-layout=split] .hero-image{position:relative;inset:auto;z-index:auto;width:100%;height:65svh;grid-column:2;grid-row:1;background:transparent}
+body[data-hero-layout=split] .hero-title{grid-column:1;grid-row:1;min-width:0}
+body[data-hero-layout=split] .hero-title h1{font-size:clamp(36px,calc(7vw * var(--hero-scale,1)),120px);line-height:.9}
+@media(max-width:700px){.section{padding-block:calc(65px * var(--section-scale,1))}.hero-title h1{font-size:clamp(36px,calc(15vw * var(--hero-scale,1)),120px)}body[data-hero-layout=split] .hero{display:flex;flex-direction:column;align-items:stretch;gap:18px;padding-top:20px}body[data-hero-layout=split] .hero-image{height:50svh}body[data-hero-layout=split] .hero-title h1{font-size:clamp(36px,calc(13vw * var(--hero-scale,1)),100px)}body[data-hero-layout=centered] .hero-image{height:46svh}}
+
+/* A janela de fotografia tem proporção 16:9, mesmo em celulares. */
+.hero-image{container-type:size;background:transparent}
+.hero-image>div{display:flex;align-items:center;justify-content:center;min-width:0;min-height:0}
+.hero-frame{width:100%;aspect-ratio:16/9;overflow:hidden;flex:none;background:var(--site-dark,#101010);}
+@supports(width:1cqh){.hero-frame{width:min(100%, calc(100cqh * 16 / 9));}}
+.hero-frame img{max-width:none;max-height:none;transition:none;}
+body[data-hero-layout=centered] .hero{align-items:center}
+body[data-hero-layout=split] .hero{padding-bottom:100px}
