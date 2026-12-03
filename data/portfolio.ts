@@ -23,7 +23,13 @@ const content = /* ADMIN_DATA_BEGIN */
       "src": "/photos/inicio/capa.png",
       "alt": "Fotografia documental 1",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "heroCrop": {
+        "fit": "cover",
+        "x": 50,
+        "y": 50,
+        "zoom": 100
+      }
     },
     {
       "src": "/photos/inicio/capa2.png",
