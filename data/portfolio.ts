@@ -71,13 +71,25 @@ const content = /* ADMIN_DATA_BEGIN */
       "src": "/photos/inicio/capa5.png",
       "alt": "Fotografia documental 5",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "heroCrop": {
+        "fit": "contain",
+        "x": 50,
+        "y": 37,
+        "zoom": 130
+      }
     },
     {
       "src": "/photos/inicio/capa6.png",
       "alt": "Fotografia documental 6",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "heroCrop": {
+        "fit": "contain",
+        "x": 50,
+        "y": 50,
+        "zoom": 131
+      }
     }
   ],
   "projects": [
