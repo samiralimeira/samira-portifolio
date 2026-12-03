@@ -1,4 +1,4 @@
-export type Photo={src:string;alt:string;width:number;height:number;caption?:string;displaySize?:string};
+export type Photo={src:string;alt:string;width:number;height:number;caption?:string;displaySize?:string;heroCrop?:{fit:'contain'|'cover';x:number;y:number;zoom:number}};
 export type Project={slug:string;title:string;category:string;description?:string;location?:string;year?:string;credits?:string;photos:Photo[]};
 const content = /* ADMIN_DATA_BEGIN */
 {
