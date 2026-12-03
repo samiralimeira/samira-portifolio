@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {projects} from '@/data/portfolio';export default function sitemap():MetadataRoute.Sitemap{const base=process.env.SITE_URL;if(!base)return [];return ['/','/portfolio','/sobre','/contato',...projects.map(p=>'/portfolio/'+p.slug)].map(path=>({url:new URL(path,base).href}))}

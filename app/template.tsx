@@ -1,0 +1,1 @@
+'use client';import {motion,useReducedMotion} from 'framer-motion';export default function Template({children}:{children:React.ReactNode}){const reduce=useReducedMotion();return <motion.div initial={{opacity:reduce?1:0}} animate={{opacity:1}} transition={{duration:reduce?0:.3}}>{children}</motion.div>}
