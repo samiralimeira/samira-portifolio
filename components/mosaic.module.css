@@ -1,0 +1,11 @@
+/* Mosaico de proporções naturais: sem recorte ou deformação. */
+.mosaic { column-count: 4; column-gap: clamp(8px, 1.3vw, 22px); }
+.mosaic > div { break-inside: avoid; display: inline-block; vertical-align: top; width: 100%; margin: 0 0 clamp(8px, 1.3vw, 22px); }
+.mosaic img { width: 100%; height: auto; display: block; }
+.desktopNav { gap: clamp(10px, 1.5vw, 24px); font-size: 10px; flex-wrap: wrap; justify-content: center; padding: 0 20px; }
+.fullMenu { min-height: 0; height: calc(100dvh - 78px); overflow-y: auto; overscroll-behavior: contain; }
+.fullMenu a { font-size: clamp(28px, 4.5vw, 64px); flex-shrink: 0; }
+@media (max-width: 1100px) { .mosaic { column-count: 3; } }
+@media (max-width: 1000px) { .desktopNav { display: none; } }
+@media (max-width: 700px) { .mosaic { column-count: 2; column-gap: 8px; } .mosaic > div { margin-bottom: 8px; } .fullMenu { height: calc(100dvh - 64px); min-height: 0; } }
+@media (max-width: 340px) { .mosaic { column-count: 1; } }

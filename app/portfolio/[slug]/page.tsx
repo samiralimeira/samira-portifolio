@@ -1,3 +1,8 @@
-import {projects} from '@/data/portfolio';import {Frame,Gallery} from '@/components/site';import {notFound} from 'next/navigation';import Link from 'next/link';
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const project=projects.find(p=>p.slug===slug);return {title:project?.title||'Projeto',description:project?.description};}
-export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const i=projects.findIndex(p=>p.slug===slug);if(i<0)notFound();const p=projects[i],next=projects[(i+1)%projects.length];return <article className="section inner"><Link href="/portfolio">← Portfólio</Link><p className="eyebrow">{p.category}</p><h1>{p.title || p.category}</h1><Frame photo={p.photos[0]} priority/><div className="project-info"><p>{p.description}</p><p>{[p.location,p.year,p.credits].filter(Boolean).join(' · ')}</p></div><Gallery photos={p.photos}/>{projects.length>1&&<Link className="next-project" href={'/portfolio/'+next.slug}>Próximo projeto ↗<h2>{next.title || next.category}</h2></Link>}</article>}
+import {categories} from '@/data/categories';
+import {projects} from '@/data/portfolio';
+import {Gallery} from '@/components/site';
+import {notFound} from 'next/navigation';
+import Link from 'next/link';
+const find = (slug:string) => categories.find(p=>p.slug===slug) || projects.find(p=>p.slug===slug);
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const p=find(slug);return {title:p?.title||p?.category||'Portfólio',description:p?.description};}
+export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const p=find(slug);if(!p)notFound();const i=categories.findIndex(c=>c.slug===slug);const next=categories[(i+1)%categories.length];return <article className="section inner"><Link href="/portfolio">← Portfólio</Link><p className="eyebrow mt-6">ACERVO / {p.photos.length} FOTOGRAFIAS</p><h1>{p.title||p.category}</h1>{p.description&&<p className="mb-8">{p.description}</p>}<Gallery photos={p.photos}/>{next&&next.slug!==slug&&<Link className="next-project" href={'/portfolio/'+next.slug}>Próxima categoria ↗<h2>{next.title}</h2></Link>}</article>}
